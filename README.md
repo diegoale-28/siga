@@ -4,6 +4,7 @@ Servidor HTTP y aplicación web para centralizar las calificaciones de una insti
 
 **C puro en el backend. HTML, CSS y JavaScript puro en el frontend. Cero dependencias externas.**
 
+[![build](https://github.com/diegoale-28/siga/actions/workflows/build.yml/badge.svg)](https://github.com/diegoale-28/siga/actions/workflows/build.yml)
 ![C](https://img.shields.io/badge/backend-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![Sin dependencias](https://img.shields.io/badge/dependencias-0-2ea44f?style=flat-square)
 ![Licencia](https://img.shields.io/badge/licencia-MIT-blue?style=flat-square)
